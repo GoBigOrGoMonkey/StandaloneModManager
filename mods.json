@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "catalogVersion": 2,
-  "generatedAt": "2026-12-29T00:49:18Z",
+  "generatedAt": "2026-12-29T04:07:05Z",
   "games": [
     {
       "id": "gt",
@@ -36,13 +36,13 @@
         {
           "id": "computer_interface",
           "title": "Computer Interface",
-          "description": "Standalone Quest port of updated Computer Interface. Shows the Computer Interface screens on the in-game Gorilla Computer monitor and keyboard, plus 32 buttons in 4 pages on the hand menu. Vanilla Gorilla OS screens are replaced while it is active. Enable only one menu at a time.",
-          "credits": "Original Computer Interface 1.6.1 by Toni Macaroni. Updated 2.x values by DecalFree. Standalone Quest port written in this project.",
+          "description": "Standalone Quest port of updated Computer Interface 2.1.6. Replaces the in-game Gorilla Computer screen and keyboard with Computer Interface: Game Settings (Room, Name, Color, Turn, Microphone, Queue, Troop, Group, Voice, AutoMute, Items, Redemption, Credits, Support), Command Line, Details and Mod Status. No hand menu. Uses the game's own computer monitor. Enable only one menu at a time.",
+          "credits": "Original Computer Interface by Toni Macaroni. Updated 2.1.6 by DecalFree. Standalone Quest port written in this project.",
           "engine": "frida",
           "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/computer-interface-payload.zip",
-          "sha256": "2676cbe7e7e62bd8332430942077086bffb264ea39ff0ad71eef180e7271fd62",
-          "size": 25004577,
-          "version": "1.0",
+          "sha256": "829a87c0c01f87a88ed28d8fea025b992aa157bc00e4c4e022dfd162c20182d4",
+          "size": 24952492,
+          "version": "2.1.6",
           "available": true,
           "defaultSelected": false
         },
