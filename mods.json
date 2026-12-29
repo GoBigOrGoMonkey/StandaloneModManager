@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "catalogVersion": 2,
+  "generatedAt": "2026-12-29T00:49:18Z",
+  "games": [
+    {
+      "id": "gt",
+      "title": "Gorilla Tag",
+      "mods": [
+        {
+          "id": "ii_menu",
+          "title": "ii's Stupid Menu",
+          "description": "Full mod menu with 1000+ mods and the built-in soundboard tab. Enable only one menu at a time.",
+          "credits": "ii's Stupid (@goldentrophy / @crimsoncauldron)",
+          "engine": "frida",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/ii-gtag-payload.zip",
+          "sha256": "b7f7d9178cad26c59ff2bcd9e53aebdb0b467618ed7e9e85906d64778af11279",
+          "size": 24994756,
+          "version": "1.0",
+          "available": true,
+          "defaultSelected": true
+        },
+        {
+          "id": "seralyth_gtag",
+          "title": "Seralyth Menu (Own port)",
+          "description": "Own Frida port written from the Seralyth C# source with 700 buttons in 10 categories. Enable only one menu at a time. Do not enable together with ii's Stupid Menu or Computer Interface.",
+          "credits": "Original Seralyth Menu C# source by Seralyth. Quest/Frida port written in this project.",
+          "engine": "frida",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/seralyth-gtag-payload.zip",
+          "sha256": "cf3b99e8de4bda60a253883b08b5f3e90c534960ae836b5fce2a360731d8e648",
+          "size": 25176656,
+          "version": "1.0",
+          "available": true,
+          "defaultSelected": false
+        },
+        {
+          "id": "computer_interface",
+          "title": "Computer Interface",
+          "description": "Standalone Quest port of updated Computer Interface. Shows the Computer Interface screens on the in-game Gorilla Computer monitor and keyboard, plus 32 buttons in 4 pages on the hand menu. Vanilla Gorilla OS screens are replaced while it is active. Enable only one menu at a time.",
+          "credits": "Original Computer Interface 1.6.1 by Toni Macaroni. Updated 2.x values by DecalFree. Standalone Quest port written in this project.",
+          "engine": "frida",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/computer-interface-payload.zip",
+          "sha256": "2676cbe7e7e62bd8332430942077086bffb264ea39ff0ad71eef180e7271fd62",
+          "size": 25004577,
+          "version": "1.0",
+          "available": true,
+          "defaultSelected": false
+        },
+        {
+          "id": "stripes_vr_menu",
+          "title": "StripesVR Menu",
+          "description": "StripesVR Frida menu for Gorilla Tag with an ImGui panel and movement tools. Enable only one menu at a time.",
+          "credits": "Stripes VR",
+          "engine": "frida",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/striped-gt-payload.zip",
+          "sha256": "51eaade0e251bc7795806e4c1a20699a360aac80bef24954d87cbcec1ac6a06a",
+          "size": 25268718,
+          "version": "1.0",
+          "available": true,
+          "defaultSelected": false
+        }
+      ]
+    },
+    {
+      "id": "bigscary",
+      "mods": [
+        {
+          "id": "bigscary_jasc",
+          "title": "StripedClient JaSC",
+          "description": "StripedClient JaSC payload for Big Scary. Big Scary 144.0 can close when the launcher opens; use the launcher's launch-only mode until a fixed payload is available.",
+          "credits": "Stripes VR and JaSC",
+          "engine": "frida",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/bigscary-jasc-payload.zip",
+          "sha256": "5e324180eb4a88b19273b99e105b3fa210c361c5da3d03d397df97a462c6f9aa",
+          "size": 24989381,
+          "version": "1.0",
+          "available": true,
+          "defaultSelected": true
+        }
+      ]
+    },
+    {
+      "id": "bwah",
+      "mods": [
+        {
+          "id": "bwah_striped",
+          "title": "StripedClient for Bwah",
+          "description": "StripedClient menu for Bwah with movement and garden tools.",
+          "credits": "Stripes VR",
+          "engine": "frida",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/bwah-striped-payload.zip",
+          "sha256": "87469050f0db54360cb786a3342ebce3ea9fb34d1cd339920a5e4d2d1fbbb26e",
+          "size": 24979262,
+          "version": "1.0",
+          "available": true,
+          "defaultSelected": true
+        }
+      ]
+    },
+    {
+      "id": "gilla",
+      "mods": [
+        {
+          "id": "gilla_kai",
+          "title": "Kai's Gilla Menu",
+          "description": "Kai's Gilla Menu ported to Gilla build 515899. Bypass watcher, appsafety namespace patch, clean self-check login fix, native menu library and soundboard audio.",
+          "credits": "Kai (Kai's Loader). Build 515899 port written in this project.",
+          "engine": "gilla",
+          "payloadUrl": "https://raw.githubusercontent.com/GoBigOrGoMonkey/StandaloneModManager/main/gilla-kai-payload.zip",
+          "sha256": "5848b0f4efde6d909219f823237c34a31da5d9ed663e5d9a67cf022df06bf1fb",
+          "size": 35448415,
+          "version": "rev 37",
+          "available": true,
+          "defaultSelected": true
+        }
+      ]
+    }
+  ]
+}
